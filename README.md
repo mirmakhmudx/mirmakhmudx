@@ -1,68 +1,45 @@
-<!-- ================= HEADER ================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00f7ff&height=220&section=header&text=Mirmakhmud%20Komilov&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Laravel%20%E2%80%A2%20System%20Design&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
-</p>
+<h1 align="center">Mirmakhmud Kamilov</h1>
+
+<p align="center"><b>Backend Developer · PHP / Laravel</b><br>Tashkent, Uzbekistan</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=520&lines=Building+scalable+backend+systems;Crafting+clean+REST+APIs;Laravel+%E2%80%A2+PostgreSQL+%E2%80%A2+Docker;Turning+ideas+into+products+%F0%9F%9A%80" alt="typing" />
+  <a href="https://www.linkedin.com/in/mirmakhmud-kamilov-a2bb53335"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mahmudkamilof@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://t.me/L_0077l"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
-<p align="center">
-  <a href="https://t.me/L_0077l"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=00F7FF" /></a>
-  <a href="mailto:mahmudkamilof@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00F7FF" /></a>
-  <a href="https://www.instagram.com/_komi1off__o3_"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00F7FF" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mirmakhmudx&label=VIEWS&color=00b8c4&style=for-the-badge" />
+## About
+
+I build backends for products where orders, payments and bookings have to be reliable.
+
+- Commercial experience with Laravel, REST APIs and the Payme, Click and Uzum Bank payment systems
+- Currently backend developer and project manager on **Mehmon.uz**, a hotel booking platform being prepared for launch
+- Software Engineering student at PDP University
+- Open to backend roles in Tashkent or remote
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,redis,docker,git,github,postman,js,react,tailwind" alt="PHP, Laravel, PostgreSQL, MySQL, Redis, Docker, Git, GitHub, Postman, JavaScript, React, Tailwind CSS">
 </p>
 
-<br/>
+## Selected projects
 
-<!-- ================= ABOUT ================= -->
-<h2>⚡ About Me</h2>
+| Project | What it is | Stack |
+|---|---|---|
+| [Hotel Booking](https://github.com/mirmakhmudx/Hotel_Booking) | Booking API that prevents double booking: idempotent requests, queues, read replica, saga and outbox, decision records | Laravel 13, PostgreSQL, Redis |
+| [AvtoNarx](https://github.com/mirmakhmudx/AvtoNarx_backend) | Car price service for the Uzbekistan market: data ingestion, median price statistics, public API (team project) | Laravel 13, Filament, Horizon, PostgreSQL |
+| [Classified Ads Platform](https://github.com/mirmakhmudx/classified-ads-platform) | Adverts with moderation, two-factor login, messaging and a REST API | Laravel 13, Elasticsearch, PostgreSQL |
+| [BitePlate](https://github.com/mirmakhmudx/Restaurant_management) | Restaurant management with four user roles and ten design patterns | Laravel 13, PostgreSQL, Docker |
+| [Elevator Simulator](https://github.com/mirmakhmudx/elevator-simulator) | Request queue and direction logic with a live browser view | Laravel 13 |
 
-<img align="right" width="340" src="https://github-readme-stats.vercel.app/api?username=mirmakhmudx&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=00f7ff&icon_color=00f7ff&text_color=c9d1d9&hide_title=true" />
+Commercial code is in private repositories.
 
-- 🧑‍💻 **Backend Developer** from **Uzbekistan** 🇺🇿
-- 🎓 Student at **PDP University**
-- 🔭 Building **scalable backend systems** & **Telegram bots**
-- 🌱 Learning **Microservices** & **Advanced System Design**
-- 💬 Ask me about **PHP, Laravel, Databases, APIs**
-- ⚡ Outside code: **Trading** & **Self-Development**
+## Activity
 
-<br clear="right"/>
-
-<br/>
-
-<!-- ================= STACK ================= -->
-<h2>🛠️ Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,docker,git,github&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=js,html,css,bootstrap,python,cpp,cs&theme=dark" />
-</p>
-
-<br/>
-
-<!-- ================= STATS ================= -->
-<h2>📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=mirmakhmudx&hide_border=true&background=0d1117&ring=00f7ff&fire=00f7ff&currStreakLabel=00f7ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mirmakhmudx&layout=compact&hide_border=true&langs_count=6&bg_color=0d1117&title_color=00f7ff&text_color=c9d1d9" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mirmakhmudx&bg_color=0d1117&color=c9d1d9&line=00f7ff&point=ffffff&area=true&area_color=00f7ff&hide_border=true&custom_title=Contribution%20Activity" />
-</p>
-
-<!-- ================= SNAKE ================= -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirmakhmudx/mirmakhmudx/output/github-snake-dark.svg" />
-    <img width="100%" alt="snake" src="https://raw.githubusercontent.com/mirmakhmudx/mirmakhmudx/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mirmakhmudx/mirmakhmudx/output/github-snake-dark.svg">
+    <img width="100%" alt="GitHub contribution graph" src="https://raw.githubusercontent.com/mirmakhmudx/mirmakhmudx/output/github-snake.svg">
   </picture>
-</p>
-
-<!-- ================= FOOTER ================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f7ff,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 </p>
