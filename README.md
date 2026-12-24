@@ -77,7 +77,6 @@ Restaurant management with four staff roles and ten design patterns.<br/>
 | Project | What it shows |
 |---|---|
 | [**Hotel_Booking**](https://github.com/mirmakhmudx/Hotel_Booking) | Booking API that prevents double booking: idempotency, outbox, saga, read replica |
-| [**AvtoNarx_backend**](https://github.com/mirmakhmudx/AvtoNarx_backend) | Car price service: data ingestion, queues, median price statistics, public API |
 | [**classified-ads-platform**](https://github.com/mirmakhmudx/classified-ads-platform) | Classified ads with moderation, two-factor login, Elasticsearch and a REST API |
 | [**Restaurant_management**](https://github.com/mirmakhmudx/Restaurant_management) | Ten design patterns in one working system |
 | [**elevator-simulator**](https://github.com/mirmakhmudx/elevator-simulator) | Request queue and direction logic, controlled from the browser |
